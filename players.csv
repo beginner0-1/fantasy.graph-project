@@ -1,0 +1,23 @@
+Player,Team,Role,Matches,Runs,Wickets,StrikeRate,Economy
+Abhishek Sharma,India,Batsman,10,300,0,150.1,0
+Ishan Kishan,India,Batsman,9,280,0,220.3,0
+Suryakumar Yadav,India,Batsman,10,355,0,175.0,0
+Tilak Varma,India,Batsman,8,240,0,145.0,0
+Shivam Dube,India,Allrounder,9,180,7,130.0,8.0
+Hardik Pandya,India,Allrounder,9,150,10,140.0,7.9
+Axar Patel,India,Allrounder,9,120,12,115.0,7.5
+Washington Sundar,India,Allrounder,7,80,8,110.0,7.8
+Jasprit Bumrah,India,Bowler,10,0,15,0,7.1
+Arshdeep Singh,India,Bowler,9,0,14,0,9.1
+Varun Chakravarthy,India,Bowler,8,0,14,0,7.8
+Babar Azam,Pakistan,Batsman,10,350,0,160.4,0
+Fakhar Zaman,Pakistan,Batsman,9,290,0,150.7,0
+Salman Ali Agha,Pakistan,Batsman,9,270,0,168.0,0
+Saim Ayub,Pakistan,Batsman,9,255,0,147.0,0
+Shadab Khan,Pakistan,Allrounder,9,200,10,135.0,7.0
+Mohammad Nawaz,Pakistan,Allrounder,9,180,14,130.0,7.3
+Abrar Ahmed,Pakistan,Bowler,10,0,16,0,5.9
+Shaheen Afridi,Pakistan,Bowler,9,0,12,0,8.0
+Haris Rauf,Pakistan,Bowler,9,0,10,0,8.5
+Usman Tariq,Pakistan,Bowler,8,0,9,0,7.9
+Naseem Shah,Pakistan,Bowler,9,0,11,0,8.8
